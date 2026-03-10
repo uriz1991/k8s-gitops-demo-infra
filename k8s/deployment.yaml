@@ -15,6 +15,6 @@ spec:
     spec:
       containers:
       - name: gitops-demo
-        image: uriz1991/k8s-gitops-demo:PLACEHOLDER
+        image: uriz1991/k8s-gitops-demo:55c1d623f1eeaf86bbed3b4a15e0849227edf6d9
         ports:
         - containerPort: 80
